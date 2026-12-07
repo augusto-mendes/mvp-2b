@@ -1,1 +1,40 @@
-<p>login works!</p>
+<main class="login-page">
+  <section class="login-card" aria-labelledby="titulo-login">
+    <h1 id="titulo-login">Ponte da Fluência</h1>
+    <p class="subtitle">Gestão da 2B Idiomas</p>
+
+    <form (ngSubmit)="entrar()" #formLogin="ngForm">
+      <label for="email">E-mail</label>
+      <input
+        id="email"
+        name="email"
+        type="email"
+        [(ngModel)]="email"
+        required
+        autocomplete="username"
+        placeholder="Digite seu e-mail"
+      />
+
+      <label for="senha">Senha</label>
+      <input
+        id="senha"
+        name="senha"
+        type="password"
+        [(ngModel)]="senha"
+        required
+        autocomplete="current-password"
+        placeholder="Digite sua senha"
+      />
+
+      @if (mensagemErro) {
+        <p class="error" role="alert">{{ mensagemErro }}</p>
+      }
+
+      <button type="submit">Entrar</button>
+    </form>
+
+    <p class="demo">
+      Acesso de teste: admin@2bidiomas.com / 123456
+    </p>
+  </section>
+</main>

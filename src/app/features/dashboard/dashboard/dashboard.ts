@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
 
 @Component({
-  imports: [],
   selector: 'app-dashboard',
-  styleUrl: './dashboard.css',
+  standalone: true,
+  imports: [],
   templateUrl: './dashboard.html',
+  styleUrl: './dashboard.css'
 })
 export class Dashboard {}
