@@ -27,10 +27,15 @@ export class Dashboard {
       this.router.navigate(['/financeiro']);
     return;
   }
-  
+
     if (tela === 'Frequência') {
   this.router.navigate(['/frequencia']);
     return;
+  }
+
+    if (tela === 'Turmas') {
+  this.router.navigate(['/turmas']);
+  return;
   }
   
   alert(`A área de ${tela} será implementada em seguida.`);
