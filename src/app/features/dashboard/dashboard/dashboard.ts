@@ -28,6 +28,11 @@ export class Dashboard {
     return;
   }
   
+    if (tela === 'Frequência') {
+  this.router.navigate(['/frequencia']);
+    return;
+  }
+  
   alert(`A área de ${tela} será implementada em seguida.`);
   }
 }
