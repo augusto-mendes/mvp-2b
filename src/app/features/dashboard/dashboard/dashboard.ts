@@ -23,6 +23,11 @@ export class Dashboard {
     return;
   }
 
+    if (tela === 'Financeiro') {
+      this.router.navigate(['/financeiro']);
+    return;
+  }
+  
   alert(`A área de ${tela} será implementada em seguida.`);
   }
 }

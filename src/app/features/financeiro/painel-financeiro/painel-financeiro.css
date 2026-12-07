@@ -1,0 +1,120 @@
+.finance-page {
+  min-height: 100vh;
+  padding: 24px;
+  background: #f3f6fa;
+  color: #172b4d;
+}
+
+.finance-card {
+  width: min(100%, 1100px);
+  margin: auto;
+  padding: 28px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px #172b4d20;
+}
+
+button {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid #1769aa;
+  border-radius: 8px;
+  background: white;
+  color: #1769aa;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.back-button {
+  margin-bottom: 20px;
+}
+
+.indicators {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin: 24px 0;
+}
+
+.indicators article {
+  padding: 18px;
+  border-radius: 10px;
+  background: #eef6fc;
+}
+
+.indicators span,
+.indicators strong {
+  display: block;
+}
+
+.indicators strong {
+  margin-top: 8px;
+  font-size: 1.3rem;
+  color: #1769aa;
+}
+
+.alert {
+  border-left: 5px solid #b42318;
+}
+
+.alert strong,
+.late {
+  color: #b42318;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 800px;
+  border-collapse: collapse;
+}
+
+caption {
+  margin-bottom: 12px;
+  text-align: left;
+  font-weight: 700;
+}
+
+th,
+td {
+  padding: 14px 10px;
+  border-bottom: 1px solid #d0d5dd;
+  text-align: left;
+}
+
+.paid {
+  color: #067647;
+}
+
+.open {
+  color: #b54708;
+}
+
+.success {
+  color: #067647;
+  font-weight: 700;
+}
+
+button:focus-visible {
+  outline: 3px solid #f4a261;
+  outline-offset: 3px;
+}
+
+@media (max-width: 800px) {
+  .indicators {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .finance-page {
+    padding: 16px;
+  }
+
+  .indicators {
+    grid-template-columns: 1fr;
+  }
+}

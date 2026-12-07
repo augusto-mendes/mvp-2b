@@ -1,0 +1,88 @@
+<main class="finance-page">
+  <section class="finance-card" aria-labelledby="titulo">
+    <button class="back-button" type="button" (click)="voltar()">
+      ← Voltar ao painel
+    </button>
+
+    <h1 id="titulo">Painel financeiro</h1>
+    <p>Consulte as mensalidades e a receita da escola.</p>
+
+    <section class="indicators" aria-label="Resumo financeiro">
+      <article>
+        <span>Receita prevista</span>
+        <strong>R$ 3.600,00</strong>
+      </article>
+
+      <article>
+        <span>Receita recebida</span>
+        <strong>R$ 2.800,00</strong>
+      </article>
+
+      <article>
+        <span>Em aberto</span>
+        <strong>R$ 800,00</strong>
+      </article>
+
+      <article class="alert">
+        <span>Vencidas</span>
+        <strong>2 mensalidades</strong>
+      </article>
+    </section>
+
+    @if (mensagem) {
+      <p class="success" role="status">{{ mensagem }}</p>
+    }
+
+    <div class="table-wrapper">
+      <table>
+        <caption>Mensalidades registradas</caption>
+        <thead>
+          <tr>
+            <th>Aluno</th>
+            <th>Parcela</th>
+            <th>Valor</th>
+            <th>Vencimento</th>
+            <th>Status</th>
+            <th>Ação</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Lucas Almeida</td>
+            <td>001</td>
+            <td>R$ 300,00</td>
+            <td>10/03/2026</td>
+            <td><span class="paid">✓ Paga</span></td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td>Lucas Almeida</td>
+            <td>002</td>
+            <td>R$ 300,00</td>
+            <td>10/04/2026</td>
+            <td><span class="open">Em aberto</span></td>
+            <td>
+              <button type="button"
+                (click)="registrarPagamento('Lucas Almeida', '002')">
+                Registrar pagamento
+              </button>
+            </td>
+          </tr>
+          <tr>
+            <td>Ana Souza</td>
+            <td>001</td>
+            <td>R$ 250,00</td>
+            <td>05/03/2026</td>
+            <td><span class="late">! Vencida</span></td>
+            <td>
+              <button type="button"
+                (click)="registrarPagamento('Ana Souza', '001')">
+                Registrar pagamento
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
