@@ -1,1 +1,59 @@
-<p>matricula-form works!</p>
+<main class="form-page">
+  <section class="form-card" aria-labelledby="titulo">
+    <button type="button" class="back-button" (click)="voltar()">
+      ← Voltar ao painel
+    </button>
+
+    <h1 id="titulo">Cadastro de aluno e matrícula</h1>
+    <p>Preencha os dados para registrar o aluno.</p>
+
+    <form #form="ngForm" (ngSubmit)="salvar()">
+      <label for="aluno">Nome do aluno</label>
+      <input id="aluno" name="aluno" [(ngModel)]="aluno" required>
+
+      <label for="responsavel">Responsável</label>
+      <input id="responsavel" name="responsavel"
+             [(ngModel)]="responsavel" required>
+
+      <label for="telefone">Telefone do responsável</label>
+      <input id="telefone" name="telefone" type="tel"
+             [(ngModel)]="telefone" required>
+
+      <label for="turma">Turma</label>
+      <select id="turma" name="turma" [(ngModel)]="turma" required>
+        <option>Inglês Básico — terça-feira, 18h</option>
+        <option>Espanhol Básico — quarta-feira, 19h</option>
+      </select>
+
+      <label for="inicio">Data de início</label>
+      <input id="inicio" name="inicio" type="date"
+             [(ngModel)]="inicio" required>
+
+      <label for="valor">Valor da mensalidade</label>
+      <input id="valor" name="valor" type="number"
+             [(ngModel)]="valor" min="0" step="0.01" required>
+
+      <label for="vencimento">Vencimento</label>
+      <input id="vencimento" name="vencimento" type="date"
+             [(ngModel)]="vencimento" required>
+
+      <label for="parcela">Parcela</label>
+      <input id="parcela" name="parcela" [(ngModel)]="parcela"
+             pattern="[0-9]{3}" maxlength="3" required>
+
+      <label for="situacao">Situação</label>
+      <select id="situacao" name="situacao" [(ngModel)]="situacao">
+        <option>Ativa</option>
+        <option>Encerrada</option>
+      </select>
+
+      @if (mensagem) {
+        <p class="success" role="status">{{ mensagem }}</p>
+      }
+
+      <button class="save-button" type="submit" [disabled]="form.invalid">
+        Salvar cadastro e matrícula
+      </button>
+    </form>
+  </section>
+</main>
