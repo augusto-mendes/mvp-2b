@@ -2,6 +2,15 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
 
+## Auto-revisão técnica
+
+- A aplicação foi organizada em componentes Angular separados por funcionalidade.
+- As rotas estão centralizadas em `app.routes.ts`.
+- Os nomes de classes, métodos e arquivos foram mantidos descritivos.
+- O login atual utiliza dados fictícios e não representa autenticação de produção.
+- Como melhoria futura, serão implementados API, banco de dados, bcrypt, JWT, validação no servidor e testes automatizados.
+- As telas possuem foco visível, rótulos nos campos, áreas de toque adequadas e indicação textual dos estados financeiros.
+
 ## Development server
 
 To start a local development server, run:

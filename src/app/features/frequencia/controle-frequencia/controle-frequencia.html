@@ -1,0 +1,58 @@
+<main class="frequency-page">
+  <section class="frequency-card" aria-labelledby="titulo">
+    <button type="button" class="back-button" (click)="voltar()">
+      ← Voltar ao painel
+    </button>
+
+    <h1 id="titulo">Controle de frequência</h1>
+    <p>Inglês Básico — terça-feira, 18h</p>
+    <p><strong>Data da aula:</strong> 17/03/2026</p>
+
+    @if (mensagem) {
+      <p class="success" role="status">{{ mensagem }}</p>
+    }
+
+    <div class="table-wrapper">
+      <table>
+        <caption>Frequência dos alunos</caption>
+        <thead>
+          <tr>
+            <th>Aluno</th>
+            <th>Status</th>
+            <th>Ação</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Lucas Almeida</td>
+            <td>Não registrado</td>
+            <td>
+              <button type="button"
+                (click)="registrar('Lucas Almeida', true)">
+                Presente
+              </button>
+              <button type="button"
+                (click)="registrar('Lucas Almeida', false)">
+                Ausente
+              </button>
+            </td>
+          </tr>
+          <tr>
+            <td>Ana Souza</td>
+            <td>Não registrado</td>
+            <td>
+              <button type="button"
+                (click)="registrar('Ana Souza', true)">
+                Presente
+              </button>
+              <button type="button"
+                (click)="registrar('Ana Souza', false)">
+                Ausente
+              </button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>

@@ -1,0 +1,37 @@
+.page {
+  min-height: 100vh;
+  padding: 24px;
+  background: #f3f6fa;
+  color: #172b4d;
+}
+
+.card {
+  width: min(100%, 800px);
+  margin: auto;
+  padding: 28px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px #172b4d20;
+}
+
+button {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid #1769aa;
+  border-radius: 8px;
+  background: white;
+  color: #1769aa;
+  cursor: pointer;
+}
+
+.turma {
+  margin-top: 24px;
+  padding: 20px;
+  border-left: 5px solid #1769aa;
+  background: #eef6fc;
+}
+
+button:focus-visible {
+  outline: 3px solid #f4a261;
+  outline-offset: 3px;
+}
