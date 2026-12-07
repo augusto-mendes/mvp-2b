@@ -18,6 +18,11 @@ export class Dashboard {
   }
 
   abrirTela(tela: string): void {
-    alert(`A área de ${tela} será implementada em seguida.`);
+    if (tela === 'Alunos') {
+      this.router.navigate(['/matriculas/nova']);
+    return;
+  }
+
+  alert(`A área de ${tela} será implementada em seguida.`);
   }
 }
