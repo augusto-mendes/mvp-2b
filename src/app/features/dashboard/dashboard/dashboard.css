@@ -1,0 +1,168 @@
+.dashboard-page {
+  min-height: 100vh;
+  padding: 24px;
+  background: #f3f6fa;
+  color: #172b4d;
+  box-sizing: border-box;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  max-width: 1200px;
+  margin: 0 auto 32px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #1769aa;
+  font-weight: 700;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 0;
+  font-size: 1.7rem;
+}
+
+.user-area {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+}
+
+.logout-button {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid #1769aa;
+  border-radius: 8px;
+  background: white;
+  color: #1769aa;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.welcome,
+.indicators,
+.quick-access {
+  max-width: 1200px;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.welcome p,
+.indicator-description,
+.access-grid small {
+  color: #52606d;
+}
+
+.indicators {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.indicator-card {
+  padding: 20px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #172b4d18;
+}
+
+.indicator-label,
+.indicator-description {
+  display: block;
+}
+
+.indicator-label {
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.indicator-card strong {
+  display: block;
+  margin-bottom: 8px;
+  color: #1769aa;
+  font-size: 1.5rem;
+}
+
+.alert-card {
+  border-left: 5px solid #b42318;
+}
+
+.alert-card strong {
+  color: #b42318;
+}
+
+.access-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.access-grid button {
+  min-height: 150px;
+  padding: 20px;
+  border: 1px solid #d0d5dd;
+  border-radius: 12px;
+  background: white;
+  color: #172b4d;
+  text-align: left;
+  cursor: pointer;
+}
+
+.access-grid button:hover {
+  border-color: #1769aa;
+  box-shadow: 0 3px 10px #172b4d20;
+}
+
+.access-grid button:focus-visible,
+.logout-button:focus-visible {
+  outline: 3px solid #f4a261;
+  outline-offset: 3px;
+}
+
+.access-grid span,
+.access-grid strong,
+.access-grid small {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.access-grid span {
+  color: #1769aa;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+@media (max-width: 800px) {
+  .indicators,
+  .access-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .dashboard-page {
+    padding: 16px;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .indicators,
+  .access-grid {
+    grid-template-columns: 1fr;
+  }
+}

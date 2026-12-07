@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-dashboard',
@@ -7,4 +8,16 @@ import { Component } from '@angular/core';
   templateUrl: './dashboard.html',
   styleUrl: './dashboard.css'
 })
-export class Dashboard {}
+export class Dashboard {
+  nomeUsuario = 'Marina Oliveira';
+
+  constructor(private router: Router) {}
+
+  sair(): void {
+    this.router.navigate(['/login']);
+  }
+
+  abrirTela(tela: string): void {
+    alert(`A área de ${tela} será implementada em seguida.`);
+  }
+}

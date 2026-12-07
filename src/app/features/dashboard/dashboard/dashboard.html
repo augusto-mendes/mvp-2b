@@ -1,1 +1,76 @@
-<p>dashboard works!</p>
+<main class="dashboard-page">
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">2B Idiomas</p>
+      <h1>Ponte da Fluência</h1>
+    </div>
+
+    <div class="user-area">
+      <span>{{ nomeUsuario }}</span>
+      <button type="button" class="logout-button" (click)="sair()">
+        Sair
+      </button>
+    </div>
+  </header>
+
+  <section class="welcome">
+    <h2>Olá, {{ nomeUsuario }}!</h2>
+    <p>Confira um resumo da gestão da escola.</p>
+  </section>
+
+  <section class="indicators" aria-label="Resumo financeiro e acadêmico">
+    <article class="indicator-card">
+      <span class="indicator-label">Alunos ativos</span>
+      <strong>12</strong>
+      <span class="indicator-description">Alunos matriculados</span>
+    </article>
+
+    <article class="indicator-card">
+      <span class="indicator-label">Receita prevista</span>
+      <strong>R$ 3.600,00</strong>
+      <span class="indicator-description">Valor esperado</span>
+    </article>
+
+    <article class="indicator-card">
+      <span class="indicator-label">Receita recebida</span>
+      <strong>R$ 2.800,00</strong>
+      <span class="indicator-description">Pagamentos registrados</span>
+    </article>
+
+    <article class="indicator-card alert-card">
+      <span class="indicator-label">Mensalidades vencidas</span>
+      <strong>2</strong>
+      <span class="indicator-description">Necessitam de acompanhamento</span>
+    </article>
+  </section>
+
+  <section class="quick-access">
+    <h2>Acessos rápidos</h2>
+
+    <div class="access-grid">
+      <button type="button" (click)="abrirTela('Alunos')">
+        <span aria-hidden="true">👥</span>
+        <strong>Alunos</strong>
+        <small>Consultar e cadastrar alunos</small>
+      </button>
+
+      <button type="button" (click)="abrirTela('Turmas')">
+        <span aria-hidden="true">📚</span>
+        <strong>Turmas</strong>
+        <small>Visualizar horários e idiomas</small>
+      </button>
+
+      <button type="button" (click)="abrirTela('Frequência')">
+        <span aria-hidden="true">✓</span>
+        <strong>Frequência</strong>
+        <small>Acompanhar presença dos alunos</small>
+      </button>
+
+      <button type="button" (click)="abrirTela('Financeiro')">
+        <span aria-hidden="true">R$</span>
+        <strong>Financeiro</strong>
+        <small>Consultar mensalidades e receitas</small>
+      </button>
+    </div>
+  </section>
+</main>
